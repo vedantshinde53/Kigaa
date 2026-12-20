@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build & Installer outputs
+dist/
+dist-web/
+*.exe
+*.dmg
+*.zip
+*.blockmap
+
+# Local SQLite database & secrets (never commit live orders or PIN hashes)
+data/
+*.db
+*.db-wal
+*.db-shm
+.env
+.env.local
+
+# OS / IDE noise
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
